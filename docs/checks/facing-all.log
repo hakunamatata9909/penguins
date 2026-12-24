@@ -1,0 +1,32 @@
+facing-all boot 2.45
+facing-all stage 1 ok 1 moves 6.64 delta 3.29
+facing-all stage 2 ok 2 moves 12.57 delta 3.85
+equipped 바다 유리
+facing-all stage 3 ok 2 moves 18.23 delta 3.64
+facing-all stage 4 ok 3 moves 24.96 delta 5.73
+facing-all stage 5 ok 3 moves 32.38 delta 5.78
+equipped 수국
+facing-all stage 6 ok 3 moves 39.21 delta 5.60
+facing-all stage 7 ok 2 moves 44.13 delta 4.18
+facing-all stage 8 ok 3 moves 51.07 delta 6.05
+facing-all stage 9 ok 3 moves 57.71 delta 5.04
+facing-all stage 10 ok 3 moves 65.78 delta 7.19
+equipped 빙하
+facing-all stage 11 ok 1 moves 70.19 delta 2.89
+facing-all stage 12 ok 2 moves 76.33 delta 5.39
+facing-all stage 13 ok 2 moves 81.93 delta 4.85
+facing-all stage 14 ok 3 moves 88.75 delta 5.82
+facing-all stage 15 ok 3 moves 96.51 delta 6.87
+equipped 벚꽃
+facing-all stage 16 ok 2 moves 105.29 delta 4.56
+facing-all stage 17 ok 3 moves 111.99 delta 5.94
+facing-all stage 18 ok 3 moves 120.17 delta 7.39
+facing-all stage 19 ok 3 moves 127.45 delta 6.29
+facing-all stage 20 ok 3 moves 134.43 delta 6.24
+facing-all stage 21 ok 3 moves 141.88 delta 5.76
+facing-all stage 22 ok 2 moves 147.59 delta 4.70
+facing-all stage 23 ok 3 moves 156.05 delta 6.96
+facing-all stage 24 ok 3 moves 163.53 delta 6.73
+facing-all stage 25 ok 3 moves 172.67 delta 7.63
+equipped 한밤의 별
+ALL {"v":2,"clears":[7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7],"best":[1,2,2,3,3,3,2,3,3,3,1,2,2,3,3,2,3,3,3,3,3,2,3,3,3],"daily":{},"firstDaily":{},"continueId":0,"resume":null,"scarf":5,"legacyWardrobe":0,"music":true,"sound":true,"motion":true,"quality":"auto","firstTime":60.88119999999951,"fullTime":113.06610000000657,"playtime":113.06610000000657,"ending":true,"mastered":true} 176.76

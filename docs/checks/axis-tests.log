@@ -1,0 +1,58 @@
+
+> penguin@1.0.0 test
+> node --test test/*.test.mjs
+
+✔ moving one pixel across the former snap boundary keeps the same rescue and direction (8.5789ms)
+✔ the first demonstration makes it home with the chicks, but falls short without their push (13.1351ms)
+✔ a full left pull has one rebound and stops behind the penguin (1.8265ms)
+✔ release uses the visible path for tiny lift jitter, but returning to origin cancels (0.687ms)
+✔ touch rolls respect the last rendered sample without swallowing flicks or deliberate corrections (1.7231ms)
+✔ postcards require every course, not a particular number of stars (2.3237ms)
+✔ the original reunion remains replayable and distinct from the all-stars portrait (0.5779ms)
+✔ the three foreground birds blink independently after the title is visible (18.213ms)
+✔ mother meshes have consistent joints, closed parts, smooth normals and bounded size (111.1284ms)
+✔ chick meshes have consistent joints, closed parts, smooth normals and bounded size (72.8944ms)
+✔ the guide recommends changing the axis that failed its actual snap test (20.1559ms)
+✔ the map separates fish and extra objectives, preserving the better previous result (95.8339ms)
+✔ mission counters distinguish cumulative actions from the largest single rescue (5.4368ms)
+✔ retry advice remains optional and matches the authored turns on the trickiest courses (2.509ms)
+✔ Typhoon: never face the return leg before the physical impact, even between frames (3.4074ms)
+✔ no early reversal when only tension changes, including a later jet (86.9487ms)
+✔ same absolute mouse endpoint gives the same shot across the pivot, including a final unpainted move (34.051ms)
+✔ 25 different courses in 5 chapters, main ending at 15 (9.9903ms)
+✔ spawn, children, fish, ice, jets and goals have room on each board (2.7296ms)
+✔ every route earns all stars in at most three slides and matches playback (110.6013ms)
+✔ guided play works at the start and from every intermediate landing (108.9643ms)
+✔ sleeping chick must be woken before rescue, also valid on one rebound (11.6471ms)
+✔ a splash costs an attempt and restores all previous progress (0.5402ms)
+✔ save and resume use the same fixed-step launch, including portals and wakes (122.2822ms)
+✔ progression preserves stars across separate runs, first completion and wardrobe thresholds (65.8906ms)
+✔ v1 saves retain the right course, awards, attempts and daily records exactly once (3.7134ms)
+✔ retired stars preserve outfits, without inflating chapter stars or awarding twice (0.5744ms)
+✔ invalid save data cannot inject commands, a locked outfit or a broken resume (0.1428ms)
+✔ calendar switches at midnight in Seoul; each set of 12 has distinct playable levels (1248.6559ms)
+✔ small and large displays allow the authored drag gestures, with keyboard assistance (193.4973ms)
+✔ quick probes in the recovery search match the animated shots (90.0369ms)
+✔ on the last stroke, any suggested change must actually get home (348.9962ms)
+✔ hints only offer routes that can be replayed from the current state (3879.0603ms)
+ℹ {"samples":646,"reachable":354,"perfect":229,"withUndo":201}
+✔ the projected glide points exactly away from the pull, even at the far edge of the ice (16.6555ms)
+✔ the same slingshot guide restores all 64 authored moves and all objectives in both orientations (330.2306ms)
+✔ full power chimes once per pull, including a retreat and return to full strength (1.1554ms)
+✔ a short first daily attempt stays distinct from the best and the two dates never mix (2.0415ms)
+✔ migration does not invent first attempts, even after a replay (0.2287ms)
+✔ a replay of an old clear does not fabricate historical completion times (3.1332ms)
+✔ a shorter run is called out once, independent of earned stars (0.7707ms)
+✔ a local file left open in another tab cannot roll back awards or daily records (1.1316ms)
+✔ the mint extension measures only the usable extra distance on the same track (74.8805ms)
+✔ the train stays on the floe and clears its turns at 30 Hz (226.5362ms)
+✔ the train stays on the floe and clears its turns at 60 Hz (107.6043ms)
+✔ the train stays on the floe and clears its turns at 120 Hz (214.2437ms)
+ℹ tests 45
+ℹ suites 0
+ℹ pass 45
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4899.4378

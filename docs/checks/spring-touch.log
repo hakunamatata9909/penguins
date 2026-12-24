@@ -1,0 +1,32 @@
+spring-touch boot 2.41
+spring-touch stage 1 ok 1 moves 6.66 delta 3.38
+spring-touch stage 2 ok 2 moves 13.26 delta 4.48
+equipped 바다 유리
+spring-touch stage 3 ok 2 moves 18.31 delta 3.83
+spring-touch stage 4 ok 3 moves 25.27 delta 5.95
+spring-touch stage 5 ok 3 moves 32.78 delta 5.93
+equipped 수국
+spring-touch stage 6 ok 3 moves 39.83 delta 5.81
+spring-touch stage 7 ok 2 moves 44.80 delta 4.22
+spring-touch stage 8 ok 3 moves 52.03 delta 6.24
+spring-touch stage 9 ok 3 moves 58.91 delta 5.21
+spring-touch stage 10 ok 3 moves 67.25 delta 7.43
+equipped 빙하
+spring-touch stage 11 ok 1 moves 71.61 delta 2.86
+spring-touch stage 12 ok 2 moves 77.84 delta 5.43
+spring-touch stage 13 ok 2 moves 83.72 delta 4.98
+spring-touch stage 14 ok 3 moves 91.17 delta 5.94
+spring-touch stage 15 ok 3 moves 99.27 delta 7.10
+equipped 벚꽃
+spring-touch stage 16 ok 2 moves 108.26 delta 4.70
+spring-touch stage 17 ok 3 moves 115.38 delta 6.23
+spring-touch stage 18 ok 3 moves 123.89 delta 7.64
+spring-touch stage 19 ok 3 moves 131.28 delta 6.41
+spring-touch stage 20 ok 3 moves 138.49 delta 6.46
+spring-touch stage 21 ok 3 moves 146.11 delta 6.01
+spring-touch stage 22 ok 2 moves 153.00 delta 5.37
+spring-touch stage 23 ok 3 moves 160.89 delta 7.15
+spring-touch stage 24 ok 3 moves 169.05 delta 7.41
+spring-touch stage 25 ok 3 moves 177.62 delta 7.82
+equipped 한밤의 별
+ALL {"v":2,"clears":[7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7],"best":[1,2,2,3,3,3,2,3,3,3,1,2,2,3,3,2,3,3,3,3,3,2,3,3,3],"daily":{},"firstDaily":{},"continueId":0,"resume":null,"scarf":5,"legacyWardrobe":0,"music":true,"sound":true,"motion":true,"quality":"auto","firstTime":64.25699999999938,"fullTime":119.14170000000729,"playtime":119.14170000000729,"ending":true,"mastered":true} 181.81

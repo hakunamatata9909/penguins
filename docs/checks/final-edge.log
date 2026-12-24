@@ -1,0 +1,32 @@
+final-edge boot 2.84
+final-edge stage 1 ok 1 moves 7.22 delta 3.44
+final-edge stage 2 ok 2 moves 13.95 delta 4.15
+equipped 바다 유리
+final-edge stage 3 ok 2 moves 19.19 delta 3.75
+final-edge stage 4 ok 3 moves 25.83 delta 5.72
+final-edge stage 5 ok 3 moves 33.28 delta 5.79
+equipped 수국
+final-edge stage 6 ok 3 moves 39.75 delta 5.18
+final-edge stage 7 ok 2 moves 45.42 delta 4.15
+final-edge stage 8 ok 3 moves 52.35 delta 6.04
+final-edge stage 9 ok 3 moves 59.03 delta 5.05
+final-edge stage 10 ok 3 moves 67.08 delta 7.16
+equipped 빙하
+final-edge stage 11 ok 1 moves 71.42 delta 2.86
+final-edge stage 12 ok 2 moves 77.45 delta 5.29
+final-edge stage 13 ok 2 moves 83.05 delta 4.86
+final-edge stage 14 ok 3 moves 89.82 delta 5.78
+final-edge stage 15 ok 3 moves 97.52 delta 6.80
+equipped 벚꽃
+final-edge stage 16 ok 2 moves 106.42 delta 4.60
+final-edge stage 17 ok 3 moves 113.13 delta 5.97
+final-edge stage 18 ok 3 moves 121.31 delta 7.43
+final-edge stage 19 ok 3 moves 128.57 delta 6.28
+final-edge stage 20 ok 3 moves 135.55 delta 6.24
+final-edge stage 21 ok 3 moves 143.02 delta 5.77
+final-edge stage 22 ok 2 moves 148.79 delta 4.74
+final-edge stage 23 ok 3 moves 156.74 delta 6.94
+final-edge stage 24 ok 3 moves 164.30 delta 6.82
+final-edge stage 25 ok 3 moves 173.03 delta 7.73
+equipped 한밤의 별
+ALL {"v":2,"clears":[7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7],"best":[1,2,2,3,3,3,2,3,3,3,1,2,2,3,3,2,3,3,3,3,3,2,3,3,3],"daily":{},"firstDaily":{},"continueId":0,"resume":null,"scarf":5,"legacyWardrobe":0,"music":true,"sound":true,"motion":true,"quality":"auto","firstTime":61.17309999999932,"fullTime":113.53980000000608,"playtime":113.53980000000608,"ending":true,"mastered":true} 177.67

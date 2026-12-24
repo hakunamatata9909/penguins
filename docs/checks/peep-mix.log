@@ -1,0 +1,12 @@
+Score 0 { db: [ -34.47, -34.47 ], peak: 0.126305 }
+Score 1 { db: [ -33.96, -33.96 ], peak: 0.130449 }
+Score 2 { db: [ -35.53, -35.53 ], peak: 0.119668 }
+Score 3 { db: [ -35.31, -35.31 ], peak: 0.100699 }
+Score 4 { db: [ -33.95, -33.95 ], peak: 0.106918 }
+Dense pickup cluster { db: [ -30.4, -30.4 ], peak: 0.156895 }
+Call pan -1 [ -37.35, -44.01 ]
+Call pan 1 [ -44.01, -37.35 ]
+Six individual voices and rapid arrivals 44100 { db: [ -32.72, -32.72 ], peak: 0.111277 }
+Six individual voices and rapid arrivals 48000 { db: [ -32.61, -32.61 ], peak: 0.127848 }
+Effects mute, restore and six-call preview passed { db: [ -35.56, -35.65 ], peak: 0.098116 }
+Sound check complete, mixed example { db: [ -32.63, -32.66 ], peak: 0.146393 }

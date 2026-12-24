@@ -1,0 +1,9 @@
+Score 0 { db: [ -34.47, -34.47 ], peak: 0.126305 }
+Score 1 { db: [ -33.96, -33.96 ], peak: 0.130449 }
+Score 2 { db: [ -35.53, -35.53 ], peak: 0.119668 }
+Score 3 { db: [ -35.31, -35.31 ], peak: 0.100699 }
+Score 4 { db: [ -33.95, -33.95 ], peak: 0.106918 }
+Dense pickup cluster { db: [ -30.46, -30.34 ], peak: 0.174648 }
+Call pan -1 [ -38.57, -45.23 ]
+Call pan 1 [ -45.23, -38.57 ]
+Sound check complete, mixed example { db: [ -32.75, -32.75 ], peak: 0.146363 }

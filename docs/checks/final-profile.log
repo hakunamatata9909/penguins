@@ -1,0 +1,48 @@
+single pass geometry {
+  actors: [
+    102612,
+    [
+      15276, 14556,
+      14556, 14556,
+      14556, 14556,
+      14556
+    ]
+  ],
+  scenery: [ 17536, [ 14184, 3352 ] ],
+  base: [ 19638, [ 172, 1392, 18074 ] ],
+  distant: [ 30720, [ 2, 15930, 12160, 2372, 256 ] ],
+  overlay: [
+    3199,
+    [
+      393, 2598, 170, 2,
+        2,    2,   2, 2,
+        2,    2
+    ]
+  ]
+}
+high {
+  size: [ 1300, 800 ],
+  frames: 180,
+  fps: 59.99800006666454,
+  p95Ms: 18.10000000000045,
+  geometries: 24,
+  textures: 8,
+  frame: 945,
+  calls: 55,
+  triangles: 259402,
+  points: 114,
+  lines: 0
+}
+low {
+  size: [ 1300, 800 ],
+  frames: 109,
+  fps: 35.99735799207411,
+  p95Ms: 28.100000000000236,
+  geometries: 24,
+  textures: 8,
+  frame: 1209,
+  calls: 46,
+  triangles: 139254,
+  points: 107,
+  lines: 0
+}

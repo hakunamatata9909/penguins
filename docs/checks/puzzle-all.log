@@ -1,0 +1,32 @@
+puzzle-all boot 2.48
+puzzle-all stage 1 ok 1 moves 6.68 delta 3.30
+puzzle-all stage 2 ok 2 moves 13.32 delta 4.47
+equipped 바다 유리
+puzzle-all stage 3 ok 2 moves 18.34 delta 3.80
+puzzle-all stage 4 ok 3 moves 25.20 delta 5.85
+puzzle-all stage 5 ok 3 moves 32.75 delta 5.91
+equipped 수국
+puzzle-all stage 6 ok 3 moves 39.75 delta 5.78
+puzzle-all stage 7 ok 3 moves 46.01 delta 5.52
+puzzle-all stage 8 ok 3 moves 53.25 delta 6.22
+puzzle-all stage 9 ok 3 moves 60.06 delta 5.15
+puzzle-all stage 10 ok 3 moves 68.23 delta 7.28
+equipped 빙하
+puzzle-all stage 11 ok 3 moves 75.79 delta 5.57
+puzzle-all stage 12 ok 3 moves 84.21 delta 7.41
+puzzle-all stage 13 ok 3 moves 91.77 delta 6.83
+puzzle-all stage 14 ok 3 moves 99.72 delta 6.95
+puzzle-all stage 15 ok 3 moves 109.40 delta 8.17
+equipped 벚꽃
+puzzle-all stage 16 ok 2 moves 118.26 delta 4.71
+puzzle-all stage 17 ok 3 moves 125.39 delta 6.25
+puzzle-all stage 18 ok 3 moves 133.96 delta 7.68
+puzzle-all stage 19 ok 3 moves 141.41 delta 6.43
+puzzle-all stage 20 ok 3 moves 148.60 delta 6.44
+puzzle-all stage 21 ok 3 moves 156.72 delta 6.46
+puzzle-all stage 22 ok 2 moves 162.76 delta 5.30
+puzzle-all stage 23 ok 3 moves 170.64 delta 7.13
+puzzle-all stage 24 ok 3 moves 178.82 delta 7.43
+puzzle-all stage 25 ok 3 moves 187.40 delta 7.84
+equipped 한밤의 별
+ALL {"v":2,"clears":[7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7],"best":[1,2,2,3,3,3,3,3,3,3,3,3,3,3,3,2,3,3,3,3,3,2,3,3,3],"daily":{},"firstDaily":{},"continueId":0,"resume":null,"scarf":5,"legacyWardrobe":0,"music":true,"sound":true,"motion":true,"quality":"auto","firstTime":73.54910000000017,"fullTime":128.4957000000078,"playtime":128.4957000000078,"ending":true,"mastered":true} 191.51

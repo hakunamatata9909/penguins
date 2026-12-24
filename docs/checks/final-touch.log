@@ -1,0 +1,32 @@
+final-touch boot 3.35
+final-touch stage 1 ok 1 moves 7.63 delta 3.38
+final-touch stage 2 ok 2 moves 14.10 delta 4.30
+equipped 바다 유리
+final-touch stage 3 ok 2 moves 19.90 delta 4.07
+final-touch stage 4 ok 3 moves 26.47 delta 5.72
+final-touch stage 5 ok 3 moves 33.82 delta 5.81
+equipped 수국
+final-touch stage 6 ok 3 moves 40.81 delta 5.73
+final-touch stage 7 ok 2 moves 45.74 delta 4.18
+final-touch stage 8 ok 3 moves 52.65 delta 6.04
+final-touch stage 9 ok 3 moves 59.28 delta 5.08
+final-touch stage 10 ok 3 moves 67.34 delta 7.18
+equipped 빙하
+final-touch stage 11 ok 1 moves 71.72 delta 2.88
+final-touch stage 12 ok 2 moves 77.76 delta 5.31
+final-touch stage 13 ok 2 moves 83.35 delta 4.85
+final-touch stage 14 ok 3 moves 90.13 delta 5.79
+final-touch stage 15 ok 3 moves 97.83 delta 6.80
+equipped 벚꽃
+final-touch stage 16 ok 2 moves 106.47 delta 4.57
+final-touch stage 17 ok 3 moves 113.19 delta 5.98
+final-touch stage 18 ok 3 moves 121.41 delta 7.44
+final-touch stage 19 ok 3 moves 128.76 delta 6.35
+final-touch stage 20 ok 3 moves 135.78 delta 6.28
+final-touch stage 21 ok 3 moves 143.21 delta 5.84
+final-touch stage 22 ok 2 moves 149.00 delta 4.73
+final-touch stage 23 ok 3 moves 157.03 delta 6.98
+final-touch stage 24 ok 3 moves 164.70 delta 6.92
+final-touch stage 25 ok 3 moves 173.24 delta 7.50
+equipped 한밤의 별
+ALL {"v":2,"clears":[7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7],"best":[1,2,2,3,3,3,2,3,3,3,1,2,2,3,3,2,3,3,3,3,3,2,3,3,3],"daily":{},"firstDaily":{},"continueId":0,"resume":null,"scarf":5,"legacyWardrobe":0,"music":true,"sound":true,"motion":true,"quality":"auto","firstTime":61.4513999999996,"fullTime":113.9640000000063,"playtime":113.9640000000063,"ending":true,"mastered":true} 178.00

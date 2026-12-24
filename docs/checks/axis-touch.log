@@ -1,0 +1,32 @@
+axis-touch boot 2.39
+axis-touch stage 1 ok 1 moves 6.06 delta 2.80
+axis-touch stage 2 ok 2 moves 12.19 delta 3.89
+equipped 바다 유리
+axis-touch stage 3 ok 2 moves 17.37 delta 3.65
+axis-touch stage 4 ok 3 moves 24.26 delta 5.86
+axis-touch stage 5 ok 3 moves 31.73 delta 5.82
+equipped 수국
+axis-touch stage 6 ok 3 moves 38.17 delta 5.20
+axis-touch stage 7 ok 2 moves 43.90 delta 4.20
+axis-touch stage 8 ok 3 moves 50.88 delta 6.08
+axis-touch stage 9 ok 3 moves 57.57 delta 5.11
+axis-touch stage 10 ok 3 moves 65.68 delta 7.20
+equipped 빙하
+axis-touch stage 11 ok 1 moves 70.05 delta 2.88
+axis-touch stage 12 ok 2 moves 76.11 delta 5.31
+axis-touch stage 13 ok 2 moves 81.72 delta 4.86
+axis-touch stage 14 ok 3 moves 88.52 delta 5.81
+axis-touch stage 15 ok 3 moves 96.28 delta 6.87
+equipped 벚꽃
+axis-touch stage 16 ok 2 moves 105.15 delta 4.63
+axis-touch stage 17 ok 3 moves 111.88 delta 5.98
+axis-touch stage 18 ok 3 moves 120.09 delta 7.47
+axis-touch stage 19 ok 3 moves 126.99 delta 5.99
+axis-touch stage 20 ok 3 moves 134.78 delta 6.27
+axis-touch stage 21 ok 3 moves 142.16 delta 5.76
+axis-touch stage 22 ok 2 moves 147.94 delta 4.74
+axis-touch stage 23 ok 3 moves 156.41 delta 6.97
+axis-touch stage 24 ok 3 moves 163.89 delta 6.73
+axis-touch stage 25 ok 3 moves 173.07 delta 7.67
+equipped 한밤의 별
+ALL {"v":2,"clears":[7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7],"best":[1,2,2,3,3,3,2,3,3,3,1,2,2,3,3,2,3,3,3,3,3,2,3,3,3],"daily":{},"firstDaily":{},"continueId":0,"resume":null,"scarf":5,"legacyWardrobe":0,"music":true,"sound":true,"motion":true,"quality":"auto","firstTime":61.293099999999534,"fullTime":113.71410000000598,"playtime":113.71410000000598,"ending":true,"mastered":true} 177.08

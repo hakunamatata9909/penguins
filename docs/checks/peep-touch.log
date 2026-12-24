@@ -1,0 +1,33 @@
+peep-touch boot 2.26
+peep-touch stage 1 ok 1 moves 6.06 delta 2.98
+peep-touch stage 2 ok 2 moves 12.26 delta 4.46
+equipped 바다 유리
+peep-touch stage 3 ok 2 moves 17.30 delta 3.81
+peep-touch stage 4 ok 3 moves 23.90 delta 5.60
+peep-touch stage 5 ok 3 moves 31.25 delta 5.94
+equipped 수국
+peep-touch stage 6 ok 3 moves 38.06 delta 5.57
+peep-touch stage 7 ok 3 moves 44.35 delta 5.54
+peep-touch stage 8 ok 3 moves 51.62 delta 6.27
+peep-touch stage 9 ok 3 moves 58.25 delta 5.21
+peep-touch stage 10 ok 3 moves 66.19 delta 7.03
+equipped 빙하
+peep-touch stage 11 ok 3 moves 73.33 delta 5.62
+peep-touch stage 12 ok 3 moves 81.21 delta 6.87
+peep-touch stage 13 ok 3 moves 88.81 delta 6.85
+peep-touch stage 14 ok 3 moves 96.73 delta 6.92
+peep-touch stage 15 ok 3 moves 106.11 delta 7.89
+equipped 벚꽃
+peep-touch stage 16 ok 2 moves 114.27 delta 4.74
+peep-touch stage 17 ok 3 moves 121.37 delta 6.21
+peep-touch stage 18 ok 3 moves 129.69 delta 7.42
+peep-touch stage 19 ok 3 moves 137.12 delta 6.42
+peep-touch stage 20 ok 3 moves 144.33 delta 6.46
+peep-touch stage 21 ok 3 moves 151.93 delta 6.17
+peep-touch stage 22 ok 2 moves 158.02 delta 5.34
+peep-touch stage 23 ok 3 moves 165.90 delta 7.13
+peep-touch stage 24 ok 3 moves 174.09 delta 7.45
+peep-touch stage 25 ok 3 moves 182.44 delta 7.61
+equipped 한밤의 별
+Chick pickups 116 voice starts 116 variations 6
+ALL {"v":2,"clears":[7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7],"best":[1,2,2,3,3,3,3,3,3,3,3,3,3,3,3,2,3,3,3,3,3,2,3,3,3],"daily":{},"firstDaily":{},"continueId":0,"resume":null,"paused":{},"scarf":5,"legacyWardrobe":0,"music":true,"sound":true,"motion":true,"quality":"auto","firstTime":72.10320000000071,"fullTime":126.31190000000827,"playtime":126.31190000000827,"ending":true,"mastered":true} 185.76

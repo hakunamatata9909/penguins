@@ -1,0 +1,9 @@
+Frame 1 [0.0, 0.0, 0.0]
+Frame 26 [0.0, 1.0, 0.0]
+Frame 36 [0.0, 1.0, 0.0]
+Frame 49 [1.0, 0.0, 0.0]
+Frame 77 [0.0, 0.0, 1.0]
+Frame 95 [0.0, 0.0, 0.0]
+mother 11 meshes 2 morphs [('Eye L', {'targetNames': ['Blink']}), ('Eye R', {'targetNames': ['Blink']})]
+chick 8 meshes 2 morphs [('Eye L', {'targetNames': ['Blink']}), ('Eye R', {'targetNames': ['Blink']})]
+OK

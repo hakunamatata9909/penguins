@@ -1,0 +1,18 @@
+✔ 390x844 touch first pull (7248.2416ms)
+ℹ hand at (202.1, 578.3), pull (0.0, 120.4) px
+✔ 1366x768 mouse first pull (6959.7661ms)
+ℹ hand at (378.4, 379.9), pull (-174.4, 0.0) px
+✔ 1440x900 mouse first pull (6594.3363ms)
+ℹ hand at (363.0, 445.5), pull (-176.3, 0.0) px
+✔ 926x521 touch first pull (6671.1201ms)
+ℹ hand at (256.8, 258.9), pull (-119.0, 0.0) px
+✔ 844x390 touch first pull (6792.9611ms)
+ℹ hand at (274.8, 200.3), pull (-89.6, 0.0) px
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 34270.9558

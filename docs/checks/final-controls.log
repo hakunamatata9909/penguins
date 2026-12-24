@@ -1,0 +1,18 @@
+✔ 390x844 touch first swipe (6760.0605ms)
+ℹ hand at (257.7, 563.3), swipe (0.0, -120.4) px
+✔ 1366x768 mouse first swipe (6766.0631ms)
+ℹ hand at (432.5, 461.7), swipe (174.4, 0.0) px
+✔ 1440x900 mouse first swipe (6656.92ms)
+ℹ hand at (426.5, 541.3), swipe (176.3, 0.0) px
+✔ 926x521 touch first swipe (8094.4243ms)
+ℹ hand at (294.3, 314.5), swipe (119.0, 0.0) px
+✔ 844x390 touch first swipe (6938.77ms)
+ℹ hand at (304.6, 241.2), swipe (89.6, 0.0) px
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 35220.1275

@@ -1,0 +1,32 @@
+puzzle-touch boot 2.22
+puzzle-touch stage 1 ok 1 moves 6.65 delta 3.29
+puzzle-touch stage 2 ok 2 moves 13.15 delta 4.46
+equipped 바다 유리
+puzzle-touch stage 3 ok 2 moves 18.20 delta 3.81
+puzzle-touch stage 4 ok 3 moves 25.08 delta 5.88
+puzzle-touch stage 5 ok 3 moves 32.62 delta 5.95
+equipped 수국
+puzzle-touch stage 6 ok 3 moves 39.63 delta 5.79
+puzzle-touch stage 7 ok 3 moves 45.87 delta 5.50
+puzzle-touch stage 8 ok 3 moves 53.12 delta 6.24
+puzzle-touch stage 9 ok 3 moves 59.94 delta 5.21
+puzzle-touch stage 10 ok 3 moves 68.11 delta 7.28
+equipped 빙하
+puzzle-touch stage 11 ok 3 moves 75.69 delta 5.58
+puzzle-touch stage 12 ok 3 moves 84.67 delta 7.46
+puzzle-touch stage 13 ok 3 moves 92.27 delta 6.85
+puzzle-touch stage 14 ok 3 moves 100.23 delta 6.96
+puzzle-touch stage 15 ok 3 moves 109.42 delta 8.18
+equipped 벚꽃
+puzzle-touch stage 16 ok 2 moves 118.20 delta 4.72
+puzzle-touch stage 17 ok 3 moves 125.31 delta 6.23
+puzzle-touch stage 18 ok 3 moves 133.86 delta 7.67
+puzzle-touch stage 19 ok 3 moves 141.25 delta 6.39
+puzzle-touch stage 20 ok 3 moves 148.43 delta 6.43
+puzzle-touch stage 21 ok 3 moves 156.53 delta 6.50
+puzzle-touch stage 22 ok 2 moves 162.60 delta 5.32
+puzzle-touch stage 23 ok 3 moves 170.48 delta 7.13
+puzzle-touch stage 24 ok 3 moves 178.68 delta 7.46
+puzzle-touch stage 25 ok 3 moves 187.26 delta 7.83
+equipped 한밤의 별
+ALL {"v":2,"clears":[7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7],"best":[1,2,2,3,3,3,3,3,3,3,3,3,3,3,3,2,3,3,3,3,3,2,3,3,3],"daily":{},"firstDaily":{},"continueId":0,"resume":null,"scarf":5,"legacyWardrobe":0,"music":true,"sound":true,"motion":true,"quality":"auto","firstTime":73.89500000000056,"fullTime":128.8318000000076,"playtime":128.8318000000076,"ending":true,"mastered":true} 191.39

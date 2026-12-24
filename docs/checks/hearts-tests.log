@@ -1,0 +1,66 @@
+
+> penguin@1.0.0 test
+> node --test test/*.test.mjs
+
+✔ moving one pixel across the former snap boundary keeps the same rescue and direction (53.6373ms)
+✔ the first demonstration makes it home with the chicks, but falls short without their push (3.6117ms)
+✔ a full left pull has one rebound and stops behind the penguin (1.5995ms)
+✔ release uses the visible path for tiny lift jitter, but returning to origin cancels (1.6057ms)
+✔ touch rolls respect the last rendered sample without swallowing flicks or deliberate corrections (0.6089ms)
+✔ postcards require every course, not a particular number of stars (1.6569ms)
+✔ the original reunion remains replayable and distinct from the all-stars portrait (0.3486ms)
+✔ the three foreground birds blink independently after the title is visible (18.0014ms)
+✔ mother meshes have consistent joints, closed parts, smooth normals and bounded size (259.566ms)
+✔ chick meshes have consistent joints, closed parts, smooth normals and bounded size (147.2032ms)
+✔ the guide recommends changing the axis that failed its actual snap test (51.7614ms)
+✔ the map separates fish and extra objectives, preserving the better previous result (93.9657ms)
+✔ mission counters distinguish cumulative actions from the largest single rescue (4.9966ms)
+✔ retry advice remains optional and matches the authored turns on the trickiest courses (3.1789ms)
+✔ Typhoon: never face the return leg before the physical impact, even between frames (2.7449ms)
+✔ no early reversal when only tension changes, including a later jet (89.9329ms)
+✔ same absolute mouse endpoint gives the same shot across the pivot, including a final unpainted move (36.2158ms)
+✔ 25 different courses in 5 chapters, main ending at 15 (1.3003ms)
+✔ spawn, children, fish, ice, jets and goals have room on each board (1.4621ms)
+✔ every route earns all stars in at most three slides and matches playback (150.8918ms)
+✔ guided play works at the start and from every intermediate landing (84.7683ms)
+✔ sleeping chick must be woken before rescue, also valid on one rebound (9.1238ms)
+✔ a splash costs an attempt and restores all previous progress (0.524ms)
+✔ save and resume use the same fixed-step launch, including portals and wakes (58.2923ms)
+✔ progression preserves stars across separate runs, first completion and wardrobe thresholds (52.3786ms)
+✔ v1 saves retain the right course, awards and daily records; only unchanged layouts replay attempts (4.8832ms)
+✔ retired stars preserve outfits, without inflating chapter stars or awarding twice (0.7364ms)
+✔ invalid save data cannot inject commands, a locked outfit or a broken resume (0.1601ms)
+✔ calendar switches at midnight in Seoul; each set of 12 has distinct playable levels (1041.8993ms)
+✔ small and large displays allow the authored drag gestures, with keyboard assistance (185.9617ms)
+✔ heart bands apply to attempts and leave every three-shot puzzle intact (1.3697ms)
+✔ park and resume multiple boards with different heart counts, independent of stars (191.2372ms)
+✔ end of an attempt and invalid save inputs cannot restore a free third shot or extra hearts (1.3414ms)
+✔ quick probes in the recovery search match the animated shots (134.5571ms)
+✔ on the last stroke, any suggested change must actually get home (312.6289ms)
+✔ hints only offer routes that can be replayed from the current state (19977.5557ms)
+ℹ {"samples":668,"reachable":355,"perfect":263,"withUndo":219}
+✔ the campaign introduces a single lock, then two, then three, with a last-shot rescue (47.7124ms)
+✔ a frozen chick reflects a glide, thawed ice lets it through in the same shot (10.0272ms)
+✔ falling into water restores ice and undo restores the exact remaining counters (12.5347ms)
+✔ the projected glide points exactly away from the pull, even at the far edge of the ice (41.1709ms)
+✔ the same slingshot guide restores all 69 authored moves and all objectives in both orientations (304.0385ms)
+✔ full power chimes once per pull, including a retreat and return to full strength (1.1272ms)
+✔ a short first daily attempt stays distinct from the best and the two dates never mix (1.6293ms)
+✔ migration does not invent first attempts, even after a replay (0.3355ms)
+✔ a replay of an old clear does not fabricate historical completion times (3.8387ms)
+✔ a shorter run is called out once, independent of earned stars (0.8122ms)
+✔ a local file left open in another tab cannot roll back awards or daily records (1.3387ms)
+✔ tension scales the visual draw continuously, stopping at full power near barriers as well as on open ice (356.8544ms)
+✔ the return stroke accelerates from rest and meets each original glide at its start and speed (23.2863ms)
+✔ the mint extension measures only the usable extra distance on the same track (107.4666ms)
+✔ the train stays on the floe and clears its turns at 30 Hz (107.1824ms)
+✔ the train stays on the floe and clears its turns at 60 Hz (99.7275ms)
+✔ the train stays on the floe and clears its turns at 120 Hz (162.6294ms)
+ℹ tests 53
+ℹ suites 0
+ℹ pass 53
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 20758.6956

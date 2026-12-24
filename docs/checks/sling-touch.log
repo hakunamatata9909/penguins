@@ -1,0 +1,32 @@
+sling-touch boot 2.37
+sling-touch stage 1 ok 1 moves 6.52 delta 3.29
+sling-touch stage 2 ok 2 moves 12.52 delta 3.86
+equipped 바다 유리
+sling-touch stage 3 ok 2 moves 18.20 delta 3.68
+sling-touch stage 4 ok 3 moves 24.91 delta 5.80
+sling-touch stage 5 ok 3 moves 32.29 delta 5.79
+equipped 수국
+sling-touch stage 6 ok 3 moves 38.72 delta 5.20
+sling-touch stage 7 ok 2 moves 44.37 delta 4.15
+sling-touch stage 8 ok 3 moves 51.33 delta 6.07
+sling-touch stage 9 ok 3 moves 58.02 delta 5.10
+sling-touch stage 10 ok 3 moves 66.12 delta 7.23
+equipped 빙하
+sling-touch stage 11 ok 1 moves 70.40 delta 2.89
+sling-touch stage 12 ok 2 moves 76.54 delta 5.40
+sling-touch stage 13 ok 2 moves 82.18 delta 4.89
+sling-touch stage 14 ok 3 moves 89.02 delta 5.83
+sling-touch stage 15 ok 3 moves 96.88 delta 6.95
+equipped 벚꽃
+sling-touch stage 16 ok 2 moves 105.85 delta 4.72
+sling-touch stage 17 ok 3 moves 112.74 delta 6.04
+sling-touch stage 18 ok 3 moves 120.95 delta 7.46
+sling-touch stage 19 ok 3 moves 128.32 delta 6.33
+sling-touch stage 20 ok 3 moves 135.34 delta 6.27
+sling-touch stage 21 ok 3 moves 142.70 delta 5.75
+sling-touch stage 22 ok 2 moves 148.47 delta 4.76
+sling-touch stage 23 ok 3 moves 156.44 delta 6.97
+sling-touch stage 24 ok 3 moves 163.92 delta 6.73
+sling-touch stage 25 ok 3 moves 173.09 delta 7.64
+equipped 한밤의 별
+ALL {"v":2,"clears":[7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7],"best":[1,2,2,3,3,3,2,3,3,3,1,2,2,3,3,2,3,3,3,3,3,2,3,3,3],"daily":{},"firstDaily":{},"continueId":0,"resume":null,"scarf":5,"legacyWardrobe":0,"music":true,"sound":true,"motion":true,"quality":"auto","firstTime":61.21329999999927,"fullTime":113.62610000000612,"playtime":113.62610000000612,"ending":true,"mastered":true} 177.06

@@ -1,0 +1,32 @@
+puzzle-orientation boot 2.68
+puzzle-orientation stage 1 ok 1 moves 6.91 delta 3.31
+puzzle-orientation stage 2 ok 2 moves 13.49 delta 4.46
+equipped 바다 유리
+puzzle-orientation stage 3 ok 2 moves 18.52 delta 3.80
+puzzle-orientation stage 4 ok 3 moves 25.40 delta 5.89
+puzzle-orientation stage 5 ok 3 moves 32.91 delta 5.91
+equipped 수국
+puzzle-orientation stage 6 ok 3 moves 39.96 delta 5.81
+puzzle-orientation stage 7 ok 3 moves 46.26 delta 5.55
+puzzle-orientation stage 8 ok 3 moves 53.49 delta 6.22
+puzzle-orientation stage 9 ok 3 moves 60.27 delta 5.20
+puzzle-orientation stage 10 ok 3 moves 68.38 delta 7.24
+equipped 빙하
+puzzle-orientation stage 11 ok 3 moves 75.46 delta 5.61
+puzzle-orientation stage 12 ok 3 moves 83.88 delta 7.42
+puzzle-orientation stage 13 ok 3 moves 91.57 delta 6.95
+puzzle-orientation stage 14 ok 3 moves 99.51 delta 6.94
+puzzle-orientation stage 15 ok 3 moves 109.26 delta 8.24
+equipped 벚꽃
+puzzle-orientation stage 16 ok 2 moves 118.10 delta 4.68
+puzzle-orientation stage 17 ok 3 moves 125.19 delta 6.21
+puzzle-orientation stage 18 ok 3 moves 133.72 delta 7.64
+puzzle-orientation stage 19 ok 3 moves 141.12 delta 6.40
+puzzle-orientation stage 20 ok 3 moves 148.29 delta 6.43
+puzzle-orientation stage 21 ok 3 moves 156.35 delta 6.42
+puzzle-orientation stage 22 ok 2 moves 162.42 delta 5.33
+puzzle-orientation stage 23 ok 3 moves 170.27 delta 7.12
+puzzle-orientation stage 24 ok 3 moves 178.45 delta 7.45
+puzzle-orientation stage 25 ok 3 moves 187.02 delta 7.83
+equipped 한밤의 별
+ALL {"v":2,"clears":[7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7],"best":[1,2,2,3,3,3,3,3,3,3,3,3,3,3,3,2,3,3,3,3,3,2,3,3,3],"daily":{},"firstDaily":{},"continueId":0,"resume":null,"scarf":5,"legacyWardrobe":0,"music":true,"sound":true,"motion":true,"quality":"auto","firstTime":74.09140000000119,"fullTime":128.86850000000834,"playtime":128.86850000000834,"ending":true,"mastered":true} 191.06

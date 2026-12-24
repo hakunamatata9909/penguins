@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" fill="none">
+  <defs>
+    <linearGradient id="head" x2="0" y2="1">
+      <stop stop-color="#32476b"/><stop offset="1" stop-color="#101f38"/>
+    </linearGradient>
+    <linearGradient id="face" x2="0" y2="1">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#e1f0ff"/>
+    </linearGradient>
+    <linearGradient id="wool" x2="0" y2="1">
+      <stop stop-color="#ff536b"/><stop offset="1" stop-color="#df183b"/>
+    </linearGradient>
+  </defs>
+  <path fill="#b6e9ff" stroke="#ebfaff" stroke-width="5" d="M7 49C7 25 25 5 48 5s41 20 41 44c0 16-5 23-12 29 2 10-10 13-29 13S17 88 19 78C12 72 7 65 7 49Z"/>
+  <path fill="url(#head)" d="M7 49C7 25 25 5 48 5s41 20 41 44c0 25-14 37-41 37S7 74 7 49Z"/>
+  <path fill="url(#face)" d="M48 52C40 34 32 21 21 30 12 38 9 57 16 67c5 8 18 13 32 13s27-5 32-13c7-10 4-29-5-37-11-9-19 4-27 22Z"/>
+  <g fill="#101d32">
+    <circle cx="26" cy="49" r="4.55"/><circle cx="70" cy="49" r="4.55"/>
+    <path d="M34 55q14-12 28 0-14 13-28 0Z"/>
+  </g>
+  <path d="M21 80Q48 91 75 80" stroke="url(#wool)" stroke-width="14" stroke-linecap="round"/>
+  <path d="M21 82Q48 93 75 82" stroke="#ff96a2" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="3 5"/>
+</svg>
